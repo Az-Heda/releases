@@ -1,0 +1,22 @@
+{
+  "version": "3.1.0",
+  "pub_date": "2026-11-30T20:17:23.129Z",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "url": "https://github.com/Az-Heda/releases/releases/download/sift-v3.1.0/sift-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNlB1dnp1R2d6bXlqbHVvSUtKOHdaRUF2R3hTVUlmM1ZqYlFRSDBkREhlaE1ESFp5Ti9GdThVWUh5QVVzMEgyRGVzZ0hhdXhWdVIrQkxTZEMzSmpyZEdHWlBNRCtkVEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY5NzQ4CWZpbGU6U2lmdF8zLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246My4xLjAKTFNkTnJnMXFqNnFvWldKTUVjOGgxcndlU09zd3ZmMXRSWHR5RWZHWjNGQmt0cXJFeldZWjJGQWxUcDhwRnd5OGJZemk4YXFJdGcrMytWRmphRUU3QlE9PQo="
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/Az-Heda/releases/releases/download/sift-v3.1.0/sift-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNlB1dnp1R2d6bXlqbHVvSUtKOHdaRUF2R3hTVUlmM1ZqYlFRSDBkREhlaE1ESFp5Ti9GdThVWUh5QVVzMEgyRGVzZ0hhdXhWdVIrQkxTZEMzSmpyZEdHWlBNRCtkVEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY5NzQ4CWZpbGU6U2lmdF8zLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246My4xLjAKTFNkTnJnMXFqNnFvWldKTUVjOGgxcndlU09zd3ZmMXRSWHR5RWZHWjNGQmt0cXJFeldZWjJGQWxUcDhwRnd5OGJZemk4YXFJdGcrMytWRmphRUU3QlE9PQo="
+    },
+    "linux-x86_64-appimage": {
+      "url": "https://github.com/Az-Heda/releases/releases/download/sift-v3.1.0/sift-linux-x86_64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNlB1dnp1R2d6bTk3RTZWSkpzQ0RyRzhJS0xiYVV3eUpRSkVmekV5M2RTSXZNbjFheUw0c3hGeVkzdHh2amhqWFB3MkFDbHBTbHcrTkJvYlZRUFFOeHlEcGNwczdlZHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY5NTI0CWZpbGU6U2lmdF8zLjEuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjMuMS4wCkpSY1pHNEg3NFFSdTg1ZmNXR3BqclJpR2UxR0JneHRkMUxxenVwVEJhNVRaSkdFOFJzZ20yQnJjNlJzZVFkTStwSzJlYngwY2tWelpZaTJkSTIxSkJRPT0K"
+    },
+    "linux-x86_64": {
+      "url": "https://github.com/Az-Heda/releases/releases/download/sift-v3.1.0/sift-linux-x86_64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNlB1dnp1R2d6bTk3RTZWSkpzQ0RyRzhJS0xiYVV3eUpRSkVmekV5M2RTSXZNbjFheUw0c3hGeVkzdHh2amhqWFB3MkFDbHBTbHcrTkJvYlZRUFFOeHlEcGNwczdlZHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY5NTI0CWZpbGU6U2lmdF8zLjEuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjMuMS4wCkpSY1pHNEg3NFFSdTg1ZmNXR3BqclJpR2UxR0JneHRkMUxxenVwVEJhNVRaSkdFOFJzZ20yQnJjNlJzZVFkTStwSzJlYngwY2tWelpZaTJkSTIxSkJRPT0K"
+    }
+  }
+}
