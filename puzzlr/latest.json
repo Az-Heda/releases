@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "pub_date": "2026-11-30T23:31:05.224Z",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "url": "https://github.com/Az-Heda/releases/releases/download/puzzlr-v1.0.0/puzzlr-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTenRhMzEzQTJ5RXhqWWZsV0h2dUMrWEp5UURUa1RVRUpWM2VLbHIzcDhXNkxhMXV1SVI5d2psYzZ0MUhacVdwUUJNZThBVWxObEkxd0NMVjh0VDEzYTJWNm0xQnNrMWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDgxMzQyCWZpbGU6UHV6emxyXzEuMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMAp0eGg5RWdmNUpXTlBIeEpYZmxETEUwTkdpYWlqSjdnTFRlM0hONk1tUDJZUzJhOHRpWjdXUHNLRlpwSUFoOEZxRnl1SXBvT2NNeFNwMVlMZ2ZmdEtCQT09Cg=="
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/Az-Heda/releases/releases/download/puzzlr-v1.0.0/puzzlr-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTenRhMzEzQTJ5RXhqWWZsV0h2dUMrWEp5UURUa1RVRUpWM2VLbHIzcDhXNkxhMXV1SVI5d2psYzZ0MUhacVdwUUJNZThBVWxObEkxd0NMVjh0VDEzYTJWNm0xQnNrMWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDgxMzQyCWZpbGU6UHV6emxyXzEuMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMAp0eGg5RWdmNUpXTlBIeEpYZmxETEUwTkdpYWlqSjdnTFRlM0hONk1tUDJZUzJhOHRpWjdXUHNLRlpwSUFoOEZxRnl1SXBvT2NNeFNwMVlMZ2ZmdEtCQT09Cg=="
+    },
+    "linux-x86_64-appimage": {
+      "url": "https://github.com/Az-Heda/releases/releases/download/puzzlr-v1.0.0/puzzlr-linux-x86_64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTenRhMzEzQTJ5RXlsNGJtTU9ZRWluNmFRZDhkYW9WZTVRbHFZblEzK3JpWmpINlo3eFdmLzBDQmRqbzFNb0ZCU2NZTG16T1dDRVZ6ODNvOHhZS3gwZXBGVXRqdTNsYUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDgxNDA4CWZpbGU6UHV6emxyXzEuMC4wX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS4wLjAKTGh5RmltUFlVdm1ZcVdRYUVtUjdtanRwanVNS1BWRHZjWkVVQWpTWXZJYXpJSkJ0dzRlNjA2MkZMVWhxYXEzbUJxUzNlZUM0OFA2ZXdkQmZwTkFhQXc9PQo="
+    },
+    "linux-x86_64": {
+      "url": "https://github.com/Az-Heda/releases/releases/download/puzzlr-v1.0.0/puzzlr-linux-x86_64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTenRhMzEzQTJ5RXlsNGJtTU9ZRWluNmFRZDhkYW9WZTVRbHFZblEzK3JpWmpINlo3eFdmLzBDQmRqbzFNb0ZCU2NZTG16T1dDRVZ6ODNvOHhZS3gwZXBGVXRqdTNsYUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDgxNDA4CWZpbGU6UHV6emxyXzEuMC4wX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MS4wLjAKTGh5RmltUFlVdm1ZcVdRYUVtUjdtanRwanVNS1BWRHZjWkVVQWpTWXZJYXpJSkJ0dzRlNjA2MkZMVWhxYXEzbUJxUzNlZUM0OFA2ZXdkQmZwTkFhQXc9PQo="
+    }
+  }
+}
