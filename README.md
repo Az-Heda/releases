@@ -10,4 +10,5 @@ by hand, and don't move or rename them, because installed apps read these paths.
 | Sift          | [all versions](../../releases?q=sift)          |
 | Orbit         | [all versions](../../releases?q=orbit)         |
 | Puzzlr        | [all versions](../../releases?q=puzzlr)        |
+| OxidePDF      | [all versions](../../releases?q=oxide-pdf)     |
 
