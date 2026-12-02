@@ -1,22 +1,22 @@
 {
-  "version": "0.1.5",
-  "pub_date": "2026-12-02T07:27:10.286Z",
+  "version": "0.1.6",
+  "pub_date": "2026-12-02T08:09:28.975Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "url": "https://github.com/Az-Heda/releases/releases/download/oxide-pdf-v0.1.5/oxide-pdf-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmhHM05meDg1UXdmamhSYlQ2VEo0VzZ6R0NYOFZ1bFZoamc2YmdlclhtVy9qQWxiRXVkNmdOZnA0OWFHdUU2VkwwSHNjRTlGcEFlZVEyVWVRYTZWZUc3MnRqOFk0clF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk2MzUxCWZpbGU6T3hpZGVQREZfMC4xLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS41CkdINXR6eUF1UFBKallXKzc0eUlpMUhBdU44aGhLeUJmRm5sK05KTXZvSFJkQ21HbVpzVGgxdlJCZ2JqUW9TdHQ1dSsxK1d5K0Y2cU5yK3Y3V1pPUkNBPT0K"
+      "url": "https://github.com/Az-Heda/releases/releases/download/oxide-pdf-v0.1.6/oxide-pdf-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmhHM05meDg1UThBSFRkU2wySFZnZi9wQ0dOS3JkVnhVOFdmRzZxUnNsbFpaNVpvRG12SUpENWhJQTdid29XVHhLaHdmQUhaQzFnNmJ3V0lVQ0tUb3hCRHh6M2NCanc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk4ODc0CWZpbGU6T3hpZGVQREZfMC4xLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42CkJFLy8vWWhmc3Z6eEV4YXFDd1IyUkZZaFZNMjVxY3pvS2pXMWRLcy9vajhoaXVUazFGWDREa29oTEQreGlxcWEzemdqTUtoUzZHSjdjTnFxZnJCeEFBPT0K"
     },
     "windows-x86_64": {
-      "url": "https://github.com/Az-Heda/releases/releases/download/oxide-pdf-v0.1.5/oxide-pdf-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmhHM05meDg1UXdmamhSYlQ2VEo0VzZ6R0NYOFZ1bFZoamc2YmdlclhtVy9qQWxiRXVkNmdOZnA0OWFHdUU2VkwwSHNjRTlGcEFlZVEyVWVRYTZWZUc3MnRqOFk0clF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk2MzUxCWZpbGU6T3hpZGVQREZfMC4xLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS41CkdINXR6eUF1UFBKallXKzc0eUlpMUhBdU44aGhLeUJmRm5sK05KTXZvSFJkQ21HbVpzVGgxdlJCZ2JqUW9TdHQ1dSsxK1d5K0Y2cU5yK3Y3V1pPUkNBPT0K"
+      "url": "https://github.com/Az-Heda/releases/releases/download/oxide-pdf-v0.1.6/oxide-pdf-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmhHM05meDg1UThBSFRkU2wySFZnZi9wQ0dOS3JkVnhVOFdmRzZxUnNsbFpaNVpvRG12SUpENWhJQTdid29XVHhLaHdmQUhaQzFnNmJ3V0lVQ0tUb3hCRHh6M2NCanc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk4ODc0CWZpbGU6T3hpZGVQREZfMC4xLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42CkJFLy8vWWhmc3Z6eEV4YXFDd1IyUkZZaFZNMjVxY3pvS2pXMWRLcy9vajhoaXVUazFGWDREa29oTEQreGlxcWEzemdqTUtoUzZHSjdjTnFxZnJCeEFBPT0K"
     },
     "linux-x86_64-appimage": {
-      "url": "https://github.com/Az-Heda/releases/releases/download/oxide-pdf-v0.1.5/oxide-pdf-linux-x86_64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmhHM05meDg1UTJmakIwekwzT3AyZzc3T2xmQjFFT3lvRGtWUjdnMjhoVEgwYlF6cmgxbDdTTlhLbUttelhRdWVMUEFRcjc5TFoxZDdrdVI5V09vU1ppNGpTRlQ4NkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk2MzY1CWZpbGU6T3hpZGVQREZfMC4xLjVfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuNQpWTVZuQ2J5OUpnaXhKbjBuNkdraWJjS1Fub2dpUCsrdHBvamJFK2YzVThlZWtCWjh6Y2syUEUzQkErL1pEUzFvNjJmc0owYTJIZUxoMEVDWTJjQzZBUT09Cg=="
+      "url": "https://github.com/Az-Heda/releases/releases/download/oxide-pdf-v0.1.6/oxide-pdf-linux-x86_64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmhHM05meDg1UTRiUXNnb0xiTzhFTzNRY201Y0Rwa01lRElNQlhSWFVRRTgzc24rbWhWMUZxY2tsZzZreWlBR1lSQk9KcHRwS2hrYlpsUHRDN3h4RGVnZ2Nza3RyR1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk4Njg1CWZpbGU6T3hpZGVQREZfMC4xLjZfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuNgpwMlU0S2Z6R2J5Zms4eTBOYisrN2FYU28xcjVTMzYzYmxhZWhHL3NGRUhac2RhWU5UREd2L1Vib1k3OHNEVmZJbm9YZldnQzlwN2hDaDhGTG9KcTNEZz09Cg=="
     },
     "linux-x86_64": {
-      "url": "https://github.com/Az-Heda/releases/releases/download/oxide-pdf-v0.1.5/oxide-pdf-linux-x86_64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmhHM05meDg1UTJmakIwekwzT3AyZzc3T2xmQjFFT3lvRGtWUjdnMjhoVEgwYlF6cmgxbDdTTlhLbUttelhRdWVMUEFRcjc5TFoxZDdrdVI5V09vU1ppNGpTRlQ4NkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk2MzY1CWZpbGU6T3hpZGVQREZfMC4xLjVfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuNQpWTVZuQ2J5OUpnaXhKbjBuNkdraWJjS1Fub2dpUCsrdHBvamJFK2YzVThlZWtCWjh6Y2syUEUzQkErL1pEUzFvNjJmc0owYTJIZUxoMEVDWTJjQzZBUT09Cg=="
+      "url": "https://github.com/Az-Heda/releases/releases/download/oxide-pdf-v0.1.6/oxide-pdf-linux-x86_64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSmhHM05meDg1UTRiUXNnb0xiTzhFTzNRY201Y0Rwa01lRElNQlhSWFVRRTgzc24rbWhWMUZxY2tsZzZreWlBR1lSQk9KcHRwS2hrYlpsUHRDN3h4RGVnZ2Nza3RyR1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk4Njg1CWZpbGU6T3hpZGVQREZfMC4xLjZfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuNgpwMlU0S2Z6R2J5Zms4eTBOYisrN2FYU28xcjVTMzYzYmxhZWhHL3NGRUhac2RhWU5UREd2L1Vib1k3OHNEVmZJbm9YZldnQzlwN2hDaDhGTG9KcTNEZz09Cg=="
     }
   }
 }
