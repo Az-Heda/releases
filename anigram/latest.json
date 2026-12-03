@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "pub_date": "2026-12-03T16:18:01Z",
+  "platforms": {
+    "linux-amd64": {
+      "url": "https://github.com/Az-Heda/releases/releases/download/anigram-v1.0.0/anigram-linux-x86_64",
+      "signature": "YSnvY0eenDWRiX6LHRi8VPBNSip2O3H6Df27ggs7bt4rh+Cbs1uTktN42gXg+wd2N44spJIxoSfvHB66UWjqDQ=="
+    }
+  }
+}
