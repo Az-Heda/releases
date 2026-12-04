@@ -1,22 +1,22 @@
 {
-  "version": "0.1.0",
-  "pub_date": "2026-12-04T13:05:02.713Z",
+  "version": "0.1.1",
+  "pub_date": "2026-12-04T13:33:04.388Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "url": "https://github.com/Az-Heda/releases/releases/download/subtrc-v0.1.0/subtrc-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWThtMUI3azg3c3pUendTRDVWb3lwQjN5MVVKNTFBNG5HbzE3QUJ4L2FzRE9GWElrZ24vbm8zRjhQVm0wYXZWSWUyRitORjJhc3RBTXFjbEdBSklQaGhiaTZtSG9RL1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg5MzI3CWZpbGU6c3VidHJjXzAuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMApoUXllZjJkTVVQVUFGRjV2QTdlTGhWYVBKYkJPVXJGZVcwU2R2dm54eGh2eE5aSE80K1poQmhBNUw1LzZWSDBELzZzY09tSWlhMUhMM0F1bjRBRWlCZz09Cg=="
+      "url": "https://github.com/Az-Heda/releases/releases/download/subtrc-v0.1.1/subtrc-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWThtMUI3azg3czlFbEZRTUllQTFkQXEwamxYNkxTVUIvcW5ZKzJENVpLSksrTTZLTytHd2NsRlBSdkV1cFBMa2ZERTF5UG8rU3ZJNmRnWmFQMkJOUFRoMlhpL21DWkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkxMDUwCWZpbGU6c3VidHJjXzAuMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMQpJVDA2Y3ZOQVN3NzNXV0QrV2x4SWErUjBqdm4wOExUUEcxSVltODZIN2NRUDFrZ3RrazRDcVRxV20rZHltS2pWcUM4RlZvNVJpTjZhTE9GMFB6bFNDdz09Cg=="
     },
     "windows-x86_64": {
-      "url": "https://github.com/Az-Heda/releases/releases/download/subtrc-v0.1.0/subtrc-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWThtMUI3azg3c3pUendTRDVWb3lwQjN5MVVKNTFBNG5HbzE3QUJ4L2FzRE9GWElrZ24vbm8zRjhQVm0wYXZWSWUyRitORjJhc3RBTXFjbEdBSklQaGhiaTZtSG9RL1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg5MzI3CWZpbGU6c3VidHJjXzAuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMApoUXllZjJkTVVQVUFGRjV2QTdlTGhWYVBKYkJPVXJGZVcwU2R2dm54eGh2eE5aSE80K1poQmhBNUw1LzZWSDBELzZzY09tSWlhMUhMM0F1bjRBRWlCZz09Cg=="
+      "url": "https://github.com/Az-Heda/releases/releases/download/subtrc-v0.1.1/subtrc-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWThtMUI3azg3czlFbEZRTUllQTFkQXEwamxYNkxTVUIvcW5ZKzJENVpLSksrTTZLTytHd2NsRlBSdkV1cFBMa2ZERTF5UG8rU3ZJNmRnWmFQMkJOUFRoMlhpL21DWkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkxMDUwCWZpbGU6c3VidHJjXzAuMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMQpJVDA2Y3ZOQVN3NzNXV0QrV2x4SWErUjBqdm4wOExUUEcxSVltODZIN2NRUDFrZ3RrazRDcVRxV20rZHltS2pWcUM4RlZvNVJpTjZhTE9GMFB6bFNDdz09Cg=="
     },
     "linux-x86_64-appimage": {
-      "url": "https://github.com/Az-Heda/releases/releases/download/subtrc-v0.1.0/subtrc-linux-x86_64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWThtMUI3azg3czJac3JYS3pvS3dBQWJNRG0xMWtmOHQ5OHRlNlRZdnVya1hEbW1la2tCSEFOdVNXb0ZRODU5NGp0a3k4WFR6ekRWRDJsYk9uOTNaNzBnbnRyMXJmNVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg5NDQyCWZpbGU6c3VidHJjXzAuMS4wX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xLjAKdWVlRXhDdTFVT0VYYXF4NEw3OTdFY1oyYmxIaSsvcmdPTnNNOEJ2cHppTzcwcVpGM0FRaUFPQm5PTTA2eVE0NHR4OU44STk3cE1JQTlOdHYwL1R5QlE9PQo="
+      "url": "https://github.com/Az-Heda/releases/releases/download/subtrc-v0.1.1/subtrc-linux-x86_64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWThtMUI3azg3c3pvb1UvZGhFbUtzdFlkaUNOSGxLaUZIZUtUaHpjSU9IWDJXYTFJY1lwTVI4aEhZL3pzS1hlUDNiWTY0Qy9ia3FiZ2tMa1ZGSkJGWWVSZzVTWVZ2bVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwOTE1CWZpbGU6c3VidHJjXzAuMS4xX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xLjEKM3RjRzJnMlI2dzZqdklEZGhFUVhWdU5MVVRRUE5qUEU5OUVFL0p3aHZhUEZpV1p5cTZNWjdKMXFvNDRKZkRCNDFMNUJIdWFPSEwzcGd2QUZCM3c1QWc9PQo="
     },
     "linux-x86_64": {
-      "url": "https://github.com/Az-Heda/releases/releases/download/subtrc-v0.1.0/subtrc-linux-x86_64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWThtMUI3azg3czJac3JYS3pvS3dBQWJNRG0xMWtmOHQ5OHRlNlRZdnVya1hEbW1la2tCSEFOdVNXb0ZRODU5NGp0a3k4WFR6ekRWRDJsYk9uOTNaNzBnbnRyMXJmNVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg5NDQyCWZpbGU6c3VidHJjXzAuMS4wX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xLjAKdWVlRXhDdTFVT0VYYXF4NEw3OTdFY1oyYmxIaSsvcmdPTnNNOEJ2cHppTzcwcVpGM0FRaUFPQm5PTTA2eVE0NHR4OU44STk3cE1JQTlOdHYwL1R5QlE9PQo="
+      "url": "https://github.com/Az-Heda/releases/releases/download/subtrc-v0.1.1/subtrc-linux-x86_64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWThtMUI3azg3c3pvb1UvZGhFbUtzdFlkaUNOSGxLaUZIZUtUaHpjSU9IWDJXYTFJY1lwTVI4aEhZL3pzS1hlUDNiWTY0Qy9ia3FiZ2tMa1ZGSkJGWWVSZzVTWVZ2bVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwOTE1CWZpbGU6c3VidHJjXzAuMS4xX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xLjEKM3RjRzJnMlI2dzZqdklEZGhFUVhWdU5MVVRRUE5qUEU5OUVFL0p3aHZhUEZpV1p5cTZNWjdKMXFvNDRKZkRCNDFMNUJIdWFPSEwzcGd2QUZCM3c1QWc9PQo="
     }
   }
 }
