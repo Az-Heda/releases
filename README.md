@@ -12,4 +12,5 @@ by hand, and don't move or rename them, because installed apps read these paths.
 | OxidePDF      | [all versions](../../releases?q=oxide-pdf)     |
 | Puzzlr        | [all versions](../../releases?q=puzzlr)        |
 | Sift          | [all versions](../../releases?q=sift)          |
+| SubTrc        | [all versions](../../releases?q=subtrc)        |
 
