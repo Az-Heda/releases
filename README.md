@@ -7,6 +7,7 @@ by hand, and don't move or rename them, because installed apps read these paths.
 | App           | Downloads                                      |
 | ------------- | ---------------------------------------------- |
 | Anigram       | [all versions](../../releases?q=anigram)       |
+| DiskWise      | [all versions](../../releases?q=diskwise)      |
 | Kadence Media | [all versions](../../releases?q=kadence-media) |
 | Orbit         | [all versions](../../releases?q=orbit)         |
 | OxidePDF      | [all versions](../../releases?q=oxide-pdf)     |
