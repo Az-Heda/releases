@@ -1,22 +1,22 @@
 {
-  "version": "2.0.2",
-  "pub_date": "2026-12-05T23:54:59.920Z",
+  "version": "2.1.2",
+  "pub_date": "2026-12-30T11:09:02.075Z",
   "platforms": {
     "windows-x86_64-nsis": {
-      "url": "https://github.com/Az-Heda/releases/releases/download/kadence-media-v2.0.2/kadence-media-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUzc2eXZXR0ZkeWNybEdMaHpPOEVMeGJxOS85YVNYSVErL3kzamJUYWVjL2FNMGZ1OGl4VTl5eGtyTHIvZTRkNVdEWUJjMkNEcHpOTUQzNXR5R0R0U3h4UC8xMHBhdndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE0NzkyCWZpbGU6S2FkZW5jZSBNZWRpYV8yLjAuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjIKVXVBTlVXUFRwendUdDBQbGpBS0NTWjBEOXgzNE0zK3BuczQ2bU9nOE80c0pLTk5JMUtVK1BVd05GQlNpNEF5aDArR2RVU09YenpSVXpOUnVmanRtRGc9PQo="
+      "url": "https://github.com/Az-Heda/releases/releases/download/kadence-media-v2.1.2/kadence-media-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUzc2eXZXR0ZkeWRyb2xmY0hKalMwRkthcHgvMHlZMTNrVytIZm9mY0RodHUzVUdIZGJ1TTF4WjV1TFpBTUU0WEc2V2xPNmVtVWNOZExNT0RtOVpTV3Zlcml5c0lwVVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI4ODEwCWZpbGU6S2FkZW5jZSBNZWRpYV8yLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjIKSHhWVWJXQVNmWjQ2bUdPcGFNZnZvcHZsUXptTUExN25rS1IweDVxVDEwa1lDcWFxbjQzS2pWd1o4S1NFS1R0anBIbFZFZ1Z4R21mbENnSHJiS1I4QUE9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/Az-Heda/releases/releases/download/kadence-media-v2.0.2/kadence-media-windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUzc2eXZXR0ZkeWNybEdMaHpPOEVMeGJxOS85YVNYSVErL3kzamJUYWVjL2FNMGZ1OGl4VTl5eGtyTHIvZTRkNVdEWUJjMkNEcHpOTUQzNXR5R0R0U3h4UC8xMHBhdndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE0NzkyCWZpbGU6S2FkZW5jZSBNZWRpYV8yLjAuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjIKVXVBTlVXUFRwendUdDBQbGpBS0NTWjBEOXgzNE0zK3BuczQ2bU9nOE80c0pLTk5JMUtVK1BVd05GQlNpNEF5aDArR2RVU09YenpSVXpOUnVmanRtRGc9PQo="
+      "url": "https://github.com/Az-Heda/releases/releases/download/kadence-media-v2.1.2/kadence-media-windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUzc2eXZXR0ZkeWRyb2xmY0hKalMwRkthcHgvMHlZMTNrVytIZm9mY0RodHUzVUdIZGJ1TTF4WjV1TFpBTUU0WEc2V2xPNmVtVWNOZExNT0RtOVpTV3Zlcml5c0lwVVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI4ODEwCWZpbGU6S2FkZW5jZSBNZWRpYV8yLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjIKSHhWVWJXQVNmWjQ2bUdPcGFNZnZvcHZsUXptTUExN25rS1IweDVxVDEwa1lDcWFxbjQzS2pWd1o4S1NFS1R0anBIbFZFZ1Z4R21mbENnSHJiS1I4QUE9PQo="
     },
     "linux-x86_64-appimage": {
-      "url": "https://github.com/Az-Heda/releases/releases/download/kadence-media-v2.0.2/kadence-media-linux-x86_64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUzc2eXZXR0ZkeVdKKyt6NzhYQlgvL1JzS0g3SFNHUkRnVkw1WjZTelQ3SG9lT1Z6RGlHM0VJRnhaYzEwWWl3ekRKa05UR3VKV3dzRnZHaCtNL2gwbXNFRitLZXQ3ZUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE0NTc1CWZpbGU6S2FkZW5jZSBNZWRpYV8yLjAuMl9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjIuMC4yCnU2SjhCR3JVSTF5bUkzdVpod0g2ZC9adnV4VEEvdGd3ZzdXVDhCQ2Q2VDduOEwvNHRXdjRzM0FjNWNXY2tJRGUzRHhwbzFMNmR1aXRqMHllaW1ITkRnPT0K"
+      "url": "https://github.com/Az-Heda/releases/releases/download/kadence-media-v2.1.2/kadence-media-linux-x86_64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUzc2eXZXR0ZkeWNZaExVc1I2OVpKb2hSOGMyRGxBM3NWR2RjLzVTR0NzTEdvN2RtV3VWa0VldVUxb08zekNPRjZvRHYwdnlnQWJBZXJoL3lOYkpDdXBYbW1NL25WRkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI4NTAzCWZpbGU6S2FkZW5jZSBNZWRpYV8yLjEuMl9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjIuMS4yCkF3RGxlZ21SVXVjTlVud2I2TTM5NHd1dmRzT1prcVJ0MHpvclpObSs0VFcvajk3cjNJRktGTXpCTDFoQzhmYXVYUXZhdWZXOXplelZOMVFUd0h6REJRPT0K"
     },
     "linux-x86_64": {
-      "url": "https://github.com/Az-Heda/releases/releases/download/kadence-media-v2.0.2/kadence-media-linux-x86_64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUzc2eXZXR0ZkeVdKKyt6NzhYQlgvL1JzS0g3SFNHUkRnVkw1WjZTelQ3SG9lT1Z6RGlHM0VJRnhaYzEwWWl3ekRKa05UR3VKV3dzRnZHaCtNL2gwbXNFRitLZXQ3ZUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE0NTc1CWZpbGU6S2FkZW5jZSBNZWRpYV8yLjAuMl9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjIuMC4yCnU2SjhCR3JVSTF5bUkzdVpod0g2ZC9adnV4VEEvdGd3ZzdXVDhCQ2Q2VDduOEwvNHRXdjRzM0FjNWNXY2tJRGUzRHhwbzFMNmR1aXRqMHllaW1ITkRnPT0K"
+      "url": "https://github.com/Az-Heda/releases/releases/download/kadence-media-v2.1.2/kadence-media-linux-x86_64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUzc2eXZXR0ZkeWNZaExVc1I2OVpKb2hSOGMyRGxBM3NWR2RjLzVTR0NzTEdvN2RtV3VWa0VldVUxb08zekNPRjZvRHYwdnlnQWJBZXJoL3lOYkpDdXBYbW1NL25WRkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI4NTAzCWZpbGU6S2FkZW5jZSBNZWRpYV8yLjEuMl9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjIuMS4yCkF3RGxlZ21SVXVjTlVud2I2TTM5NHd1dmRzT1prcVJ0MHpvclpObSs0VFcvajk3cjNJRktGTXpCTDFoQzhmYXVYUXZhdWZXOXplelZOMVFUd0h6REJRPT0K"
     }
   }
 }
